@@ -46,6 +46,7 @@ Materials for marketing and promotional use.
   - Stream backgrounds (PNG, WEBP)
 - **flashcards/** - Physical flashcard designs
   - Various sizes for beach, car, market themes
+- **posters/** - Shareable one-page posters (WhatsApp chat 1080x1350 and Status 1080x1920)
 - **badges/** - App store and platform badges
   - `raster/` - PNG versions
   - `vector/` - SVG versions
